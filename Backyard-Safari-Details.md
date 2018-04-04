@@ -5,21 +5,21 @@ Technically, the react front end renders the website to the user, interpreting i
 Log in and Account creation is supplemented with bcrypt and crypto to create user specific login tokens to assist with securely managing account sessions with the app. 
 
 The current database containers are generally organized as follows:
-1. Users
-* UserID
-* Email
-* Password
-1. Images
-* ImageID
-* GameID
-* UserID
-* uploadDate
-* Description
-1. Games
-* GameID
-* MasterUserID
-* ChallengerUserID
-* MasterImageID
-* ChallengerImageID
-* StartDate
-* IsFinished
+1. Users:
+_UserID_,
+_Email_,
+_Password_
+2. Images
+_ImageID_,
+_GameID_,
+_UserID_,
+_uploadDate_,
+_Description_
+3. Games
+_GameID_,
+_MasterUserID_,
+_ChallengerUserID_,
+_MasterImageID_,
+_ChallengerImageID_,
+_StartDate_,
+_IsFinished_
