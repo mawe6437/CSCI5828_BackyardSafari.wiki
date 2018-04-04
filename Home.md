@@ -9,3 +9,12 @@ You can access a working version [here](http://linkhere.com).
 Here is an index of our Wiki:
 * Burn up and Burn down charts
 * [System details](https://github.com/mawe6437/CSCI5828_BackyardSafari/wiki/Backyard-Safari-Details)
+
+A general roadmap of the features is below. 
+
+|Feature|Status|ETA|
+|:---:|:---:|:---:|
+|Log in and log out | **Complete** | N/A |
+|Image upload and storage | *In Progress* | 13 April 2018 |
+|Dueling capability | *In Progress* | 20 April 2018 |
+|Image recognition | *In Progress* | *TBD* |
