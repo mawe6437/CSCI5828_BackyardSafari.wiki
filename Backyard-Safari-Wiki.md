@@ -8,7 +8,7 @@ You can access a working version [here](http://linkhere.com).
 
 Here is an index of our Wiki:
 * Burn up and Burn down charts
-* [System details]()
+* [System details](https://github.com/mawe6437/CSCI5828_BackyardSafari/wiki/Backyard-Safari-Details)
 
 A general roadmap of the features is below:
 | Feature | Status | ETA |
