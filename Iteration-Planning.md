@@ -2,7 +2,13 @@
 
 ## Sprint 1
 
-### Velocity: 16
+### Velocity: 15
+
+### Initial Velocity Calculation:
+There are 4 people on our team with a Sprint duration of 2 weeks (10 business days).  So the ideal velocity would be 4 x 10 = 40 points.  But converting to a realistic schedule would give us a max of 4 x 10 x .5 = 20 points and a min of 4 x 10 x .25 = 10 points.  We decided to use the halfway estimate and go with 15 points as our initial Velocity.
+
+### Iteration Prediction
+Our current User Story total point value (Backlog + Sprint 1) is 36 points. round_up(36/15) = 3 iterations. 3 iterations x 2 week Sprint length = 6 weeks until release.
 
 ## Sprint 2
 
