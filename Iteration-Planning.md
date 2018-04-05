@@ -20,4 +20,4 @@ Our current User Story total point value (Backlog + Sprint 1) is 36 points. roun
 
 # Iteration Burndown
 [Iteration and Daily Burndown Charts](https://docs.google.com/spreadsheets/d/1zF5j8qH53rHop3l4tZDkf6gpkKuVnLelQzaBUFATCmI/edit?usp=sharing)
-## NOTE: Iteration Burndown is Tab #1, Sprint Daily Burndown starts at Tab #2
+### NOTE: Iteration Burndown is Tab #1, Sprint Daily Burndown starts at Tab #2
