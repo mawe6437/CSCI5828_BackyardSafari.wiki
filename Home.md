@@ -9,6 +9,7 @@ You can access a working version [here](http://ec2-18-188-26-9.us-east-2.compute
 Here is an index of our Wiki:
 * [Iteration Planning](https://github.com/mawe6437/CSCI5828_BackyardSafari/wiki/Iteration-Planning)
 * [System details](https://github.com/mawe6437/CSCI5828_BackyardSafari/wiki/Backyard-Safari-Details)
+* [Project Overview] (https://github.com/kenbod/5828_S18/wiki/Backyard_Safari)
 
 A general roadmap of the features is below. 
 
