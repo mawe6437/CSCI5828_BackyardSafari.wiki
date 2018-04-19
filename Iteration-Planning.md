@@ -12,7 +12,8 @@ Our current User Story total point value (Backlog + Sprint 1) is 36 points. roun
 
 ## Sprint 2
 
-### Velocity: TBD
+### Velocity: 24
+We completed 16 story points in Sprint 1. We decided to go with a velocity of about 24 points, as we felt we could do more work this sprint and complete more user stories. 
 
 ## Sprint 3
 
