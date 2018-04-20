@@ -19,7 +19,7 @@ _Description_
 _GameID_,
 _MasterUserID_,
 _ChallengerUserID_,
-_MasterImageID_,
-_ChallengerImageID_,
+_MasterImage_,
+_ChallengerImage_,
 _StartDate_,
 _IsFinished_
