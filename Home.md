@@ -15,6 +15,7 @@ Here is an index of our Wiki:
 * [Iteration Planning](https://github.com/mawe6437/CSCI5828_BackyardSafari/wiki/Iteration-Planning)
 * [System details](https://github.com/mawe6437/CSCI5828_BackyardSafari/wiki/Backyard-Safari-Details)
 * [Project Overview](https://github.com/kenbod/5828_S18/wiki/Backyard_Safari)
+* [Testing with Mocha and Chai](https://github.com/mawe6437/CSCI5828_BackyardSafari/wiki/Code-testing)
 
 ### Roadmap
 A general roadmap of the features is below. 
@@ -37,4 +38,3 @@ A general roadmap of the features is below.
    - create a game
    - view my games
    - search games
-
