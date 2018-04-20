@@ -4,6 +4,16 @@ Technically, the react front end renders the website to the user, interpreting i
 
 Log in and account creation is supplemented with [bcrypt](https://www.npmjs.com/package/bcrypt) to create user specific login tokens to assist with securely managing account sessions with the app. 
 
+Here is an overview of the application functions/pages to date:
+ * CreateAccount.js / CreateAccountForm.js - reads user input of user name and password and passes the information, along with a server-side KEY to store the information in the database and log in for a session.
+ * LoginForm.js - compares user input of username and password against database for a correct match and logs in if true. 
+ * Dashboard.js - the index of where to go in the game. 
+ * CreateGame.js - allows the user to create a new game by giving it a description and uploading an image. The uploaded image and description are placed in the database, with the image considered the "master image."
+ * MyGames.js - Queries database for all games created by the user and displays all games with a link to view the game.
+ * SearchGames.js - Queries the database for all "open" games (needing a challenger) and displays in a table. Links to ViewGames.
+ * ViewGame.js - Takes the Master to see the game in interest. While in development, we will develop this page to allow the master and challenger to view each game and we can compare images and duel. *To be completed in sprint 3*.
+
+
 The current database containers are generally organized as follows:
 1. Users:
 _UserID_,
