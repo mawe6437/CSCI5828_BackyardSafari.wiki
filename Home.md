@@ -8,7 +8,7 @@ Welcome! What is **Backyard Safari**? Well, its a online interactive game, built
 At the forest level, this application will allow people to form games with a "master" person who identifies an animal and its name by an uploaded picture of it. The challenger of the game then have to find a pictuer of that animal and upload itself into the game. The master will then be able to see the uploaded pictures and make a decision based upon the picture whether the challenger "win" the session or not. Several of these games going on in parallel.
 
 ### Working version
-You can access a working version [here](http://ec2-18-188-26-9.us-east-2.compute.amazonaws.com:3000).
+You can access a working version [here](http://ec2-18-188-26-9.us-east-2.compute.amazonaws.com:5000).
 
 ### Index of Wiki
 Here is an index of our Wiki:
