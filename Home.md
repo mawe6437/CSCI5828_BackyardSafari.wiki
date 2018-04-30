@@ -41,9 +41,9 @@ A general roadmap of the features is below.
 
 #### SPRINT 3 UPDATE
    For the final Sprint, the main functionality of the project was finished.  This includes:
-    - Submitting a challenge image for a game
-    - Accepting/Rejecting a challenge image
-    - Deleting a game
-    - Deleting a challenge image
-    - Event log
-    - Points system 
+   - Submitting a challenge image for a game
+   - Accepting/Rejecting a challenge image
+   - Deleting a game
+   - Deleting a challenge image
+   - Event log
+   - Points system 
