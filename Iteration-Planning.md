@@ -17,7 +17,8 @@ We completed 16 story points in Sprint 1. We decided to go with a velocity of ab
 
 ## Sprint 3
 
-### Velocity: TBD
+### Velocity: 28
+As anticipated, we completed all 24 story points for Sprint 2.  In order to finish all priority items (including project presentation and final testing) we have 28 story points for Sprint 3. This is more than the previous Sprint but the team will more than likely contribute more hours this Sprint to finish the project.
 
 # Iteration Burndown
 [Iteration and Daily Burndown Charts](https://docs.google.com/spreadsheets/d/1zF5j8qH53rHop3l4tZDkf6gpkKuVnLelQzaBUFATCmI/edit?usp=sharing)
