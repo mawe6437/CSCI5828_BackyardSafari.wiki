@@ -40,7 +40,7 @@ A general roadmap of the features is below.
    - search games
 
 #### SPRINT 3 UPDATE
-    For the final Sprint, the main functionality of the project was finished.  This includes:
+   For the final Sprint, the main functionality of the project was finished.  This includes:
     - Submitting a challenge image for a game
     - Accepting/Rejecting a challenge image
     - Deleting a game
