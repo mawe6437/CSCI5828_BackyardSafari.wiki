@@ -34,7 +34,16 @@ A general roadmap of the features is below.
    In the first Sprint, Ryan was able to create a login page, Bill was able to find a stub for the MongoDB code and Matt and Hansol integrated the project and added a prototype for the upload page. 
 
 #### SPRINT 2 UPDATE 
-   During this Sprint, funtioncs we created are following:
+   During this Sprint, the following functionality was created and tested:
    - create a game
    - view my games
    - search games
+
+#### SPRINT 3 UPDATE
+    For the final Sprint, the main functionality of the project was finished.  This includes:
+    - Submitting a challenge image for a game
+    - Accepting/Rejecting a challenge image
+    - Deleting a game
+    - Deleting a challenge image
+    - Event log
+    - Points system 
