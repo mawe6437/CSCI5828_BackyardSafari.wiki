@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://s14.postimg.org/nomm2dddd/Screen_Shot_2018-04-04_at_4.43.02_PM.png" width=40%>
+<img src="https://github.com/dhsol1126/Software-Engineering/blob/master/pics/title.png">
 </p>
 
 Welcome! What is **Backyard Safari**? Well, its a online interactive game, built on node, react and MongoDB to allow users to log in, upload pictures, including those from their environment and "*duel*" others in the game to see if they have pictures of matching items. 
