@@ -26,8 +26,8 @@ A general roadmap of the features is below.
 |Image upload and storage | **Complete** | 13 April 2018 |
 |Game create and store| **Complete** | 20 April 2018 |
 |Dueling capability | **Complete** | 27 April 2018 |
-|Scoring capability | *In Progress* | 30 April 2018 |
-|Image recognition | *In Progress* | *TBD* |
+|Scoring capability | *Complete* | 30 April 2018 |
+|Image recognition | *Complete* | *TBD* |
 
 ### Sprint
 #### SPRINT 1 UPDATE
